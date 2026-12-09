@@ -8,7 +8,7 @@ The full picture, with write-ups of each project, is on my site: **[mawwabkhan.c
 
 - **[Tangent](https://mawwabkhan.com/work/tangent)**: architecture-aware incident context and pull-request validation for cloud-native systems.
 - **[UniTrack](https://github.com/M-Awwab-Khan/UniTrack)**: a unified academic management platform for university students.
-- **[SLO-aware chaos engineering](https://github.com/M-Awwab-Khan/cc-cep)**: chaos experiments that pace their fault intensity to the error budget left.
+- **[SLO-aware chaos engineering](https://github.com/M-Awwab-Khan/SLO-Aware-Chaos-Engineering-for-Cloud-Native-Applications)**: chaos experiments that pace their fault intensity to the error budget left.
 - Working through *AI Engineering From Scratch*, implementing each concept myself rather than treating it as a black box.
 
 **Recent writing**
