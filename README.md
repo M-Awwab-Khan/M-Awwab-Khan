@@ -14,6 +14,7 @@ The full picture, with write-ups of each project, is on my site: **[mawwabkhan.c
 **Recent writing**
 
 <!-- writing:start -->
+- [Breaking things on purpose, without breaking the promise](https://mawwabkhan.com/writing/chaos-engineering-error-budget)
 - [The Transformers: A Secret Code AI Uses to Understand Us All](https://mawwabkhan.com/writing/transformers)
 - [Introduction to Vector Databases: A Way of Storing High-Dimensional Data](https://mawwabkhan.com/writing/vector-databases)
 <!-- writing:end -->
