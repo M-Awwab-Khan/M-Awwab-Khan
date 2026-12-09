@@ -6,7 +6,7 @@ import re
 import urllib.request
 import xml.etree.ElementTree as ET
 
-FEED = "https://m-awwab-khan.vercel.app/rss.xml"
+FEED = "https://mawwabkhan.com/rss.xml"
 LIMIT = 5
 
 req = urllib.request.Request(FEED, headers={"User-Agent": "profile-readme-updater"})
